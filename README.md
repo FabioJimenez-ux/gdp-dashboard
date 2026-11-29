@@ -76,7 +76,7 @@ El dashboard no es un análisis nuevo: presenta los mismos datos y conclusiones 
 
 ## Autor
 
-- **Estudiante:** Renan Fabio Jimenez Jimenez
+- **Estudiante de Maestria:** Renan Fabio Jimenez Jimenez
 - **Curso:** Programación para el análisis de datos (203238834) — Grupo 203238834_3
 - **Tutor:** Felipe Alexander Pipicano Guzman
 - **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)
