@@ -1,6 +1,6 @@
 # ⚡ ¿Con qué produce electricidad el mundo? — Dashboard interactivo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://REEMPLAZAR-CON-TU-URL.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://REEMPLAZAR-CON-TU-URL.streamlit.app](https://gdp-dashboard-ggghctnnyybwjjfskgbvdf.streamlit.app/))
 
 **🔗 Dashboard publicado:** https://REEMPLAZAR-CON-TU-URL.streamlit.app
 
